@@ -17,6 +17,8 @@ const depenses = [
 console.log(depenses)
 function afficherDepenses(liste){
 const listeDepenses = document.getElementById("liste-depenses")
+//on vide la liste d'abord, sinon les dépenses s'ajouteraient à celles déjà affichées ».
+listeDepenses.innerHTML = ""
 for(let i = 0; i < liste.length; i++){
     const depense = liste[i]
     const depense1 = document.createElement("li")
