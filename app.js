@@ -15,3 +15,13 @@ const depenses = [
     }
 ]
 console.log(depenses)
+function afficherDepenses(liste){
+const listeDepenses = document.getElementById("liste-depenses")
+for(let i = 0; i < liste.length; i++){
+    const depense = liste[i]
+    const depense1 = document.createElement("li")
+    depense1.textContent = `${depense.libelle} - ${depense.montant} FCFA (${depense.categorie})`
+    listeDepenses.appendChild(depense1)
+}
+} 
+afficherDepenses(depenses)
