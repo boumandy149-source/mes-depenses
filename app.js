@@ -27,3 +27,17 @@ for(let i = 0; i < liste.length; i++){
 }
 } 
 afficherDepenses(depenses)
+const formulaireDepenses = document.getElementById("formulaire-depenses")
+formulaireDepenses.addEventListener("submit", (event)=>{
+    event.preventDefault();
+    // je recupere tout les elements du formulaire entres par l'utlisateur et je les stockes dans un objet 
+    const libelle = document.getElementById("libelle").value
+    const montant = parseInt(document.getElementById("montant").value)
+    const categorie = document.getElementById("categorie").value
+    const date = document.getElementById("date").value
+    const nouvelleDepense = {id: Date.now(), libelle: libelle, montant:montant, categorie:categorie, date:date}
+    console.log(nouvelleDepense)
+    depenses.push(nouvelleDepense)
+    afficherDepenses(depenses)
+    formulaireDepenses.reset()
+})

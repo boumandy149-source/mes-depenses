@@ -10,7 +10,34 @@
 </head>
 <body>
     <h1>Mes depenses</h1>
-    <ul id="liste-depenses"></ul>
+        <form id="formulaire-depenses">
+            <div>
+            <label for="libelle">Libelle</label>
+            <input type="text" id="libelle" placeholder="Ex : Taxi">
+            </div><br>
+            <div>
+                <label for="montant">Montant</label>
+                <input type="number" id="montant" placeholder="Ex : 500 FCFA">
+            </div><br>
+            <div>
+                <label for="categorie">Categorie</label>
+                <select id="categorie" name="categorie">
+                    <option value="transport">Transport</option>
+                    <option value="nourriture">Nourriture</option>
+                    <option value="telephone">Telephone</option>
+                    <option value="etude">Etude</option>
+                </select>
+            </div><br>
+            <div>
+                <label for="date">Date</label>
+                <input type="date" id="date">
+            </div><br>
+            <div>
+                <button type="submit">Ajouter</button>
+            </div>
+        </form>
+        <ul id="liste-depenses"></ul>
+
     
 </body>
 </html>
